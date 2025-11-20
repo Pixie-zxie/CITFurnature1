@@ -1,0 +1,7 @@
+{
+  "parent": "citfurnature:block/stool",
+  "textures": {
+    "0": "citfurnature:block/stripped_oak_log_a"
+  }
+}
+
